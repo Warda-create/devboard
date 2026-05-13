@@ -42,7 +42,7 @@ DevBoard helps users manage projects, organize tasks, and track workflow progres
 - Next.js App Router architecture
 - Scalable frontend structure
 - Zustand global state management
-- Protected routes with middleware
+- Protected routes via middleware
 - Dynamic routing ([id] pages)
 - UI component reusability
 - Optimistic UI updates
@@ -64,11 +64,29 @@ DevBoard helps users manage projects, organize tasks, and track workflow progres
 
 # 📂 Project Structure
 
-```bash
 devboard/
-│
 ├── app/
+│   ├── layout.tsx
+│   ├── page.tsx
+│   ├── globals.css
+│   ├── (auth)/
+│   │   ├── login/
+│   │   └── signup/
+│   ├── (dashboard)/
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
+│   │   ├── projects/
+│   │   │   ├── page.tsx
+│   │   │   └── [id]/
+│   │   │       └── page.tsx
+│   │   └── tasks/
+│   │       └── page.tsx
 ├── components/
+│   ├── ui/
+│   ├── layout/
+│   ├── dashboard/
+│   ├── projects/
+│   └── tasks/
 ├── hooks/
 ├── services/
 ├── store/
@@ -77,73 +95,98 @@ devboard/
 ├── middleware.ts
 ├── public/
 ├── package.json
-🔐 Authentication System
-Mock auth using LocalStorage
-Protected routes via middleware
-User-based data separation
-Login / Signup flow
-📊 Modules
-Dashboard
-Project overview
-Activity feed
-Stats cards
-Projects
-Create / edit / delete projects
-Dynamic project pages
-Project status tracking
-Tasks
-Kanban board system
-Drag & drop tasks
-Priority & status management
-Filtering system
-🎨 UI Highlights
-SaaS-inspired UI design
-Glassmorphism login/signup pages
-Clean dashboard layout
-Responsive grid system
-Reusable components
-Smooth transitions
-⚡ Performance
-Optimistic UI updates
-Lightweight state management (Zustand)
-Component-based architecture
-Fast client-side interactions
-Modular folder structure
-🚀 Getting Started
-git clone https://github.com/Warda-create/devboard.git
-cd devboard
-npm install
-npm run dev
 
-Open:
-http://localhost:3000
+---
 
-🌐 Deployment
+# 🔐 Authentication System
 
-Live URL:
-https://devboard-lyart.vercel.app
+Mock auth using LocalStorage  
+Protected routes via middleware  
+User-based data separation  
+Login / Signup flow  
 
-GitHub:
-https://github.com/Warda-create/devboard
+---
 
-Deploy on Vercel:
-https://vercel.com
+# 📊 Modules
 
-🔮 Future Improvements
-Backend integration
-Database support
-Real-time updates
-Notifications system
-Dark mode toggle
-File uploads
-Team collaboration
-Role-based access control
-Calendar integration
-👨‍💻 Author
+## Dashboard
+Project overview  
+Activity feed  
+Stats cards  
 
-Built with ❤️ by Warda-create
- using Next.js, TypeScript, Tailwind CSS, and Zustand.
+## Projects
+Create / edit / delete projects  
+Dynamic project pages  
+Project status tracking  
 
-📄 License
+## Tasks
+Kanban board system  
+Drag & drop tasks  
+Priority & status management  
+Filtering system  
+
+---
+
+# 🎨 UI Highlights
+
+SaaS-inspired UI design  
+Glassmorphism login/signup pages  
+Clean dashboard layout  
+Responsive grid system  
+Reusable components  
+Smooth transitions  
+
+---
+
+# ⚡ Performance
+
+Optimistic UI updates  
+Lightweight state management (Zustand)  
+Component-based architecture  
+Fast client-side interactions  
+Modular folder structure  
+
+---
+
+# 🚀 Getting Started
+
+git clone https://github.com/Warda-create/devboard.git  
+cd devboard  
+npm install  
+npm run dev  
+
+Open: http://localhost:3000  
+
+---
+
+# 🌐 Deployment
+
+Live URL: https://devboard-lyart.vercel.app  
+GitHub: https://github.com/Warda-create/devboard  
+Deploy on Vercel: https://vercel.com  
+
+---
+
+# 🔮 Future Improvements
+
+Backend integration  
+Database support  
+Real-time updates  
+Notifications system  
+Dark mode toggle  
+File uploads  
+Team collaboration  
+Role-based access control  
+Calendar integration  
+
+---
+
+# 👨‍💻 Author
+
+Built with ❤️ by Warda-create (https://github.com/Warda-create) using Next.js, TypeScript, Tailwind CSS, and Zustand.
+
+---
+
+# 📄 License
 
 MIT License
